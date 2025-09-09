@@ -1,0 +1,168 @@
+/* Importação de fonte do Google Fonts */
+@import url('https://fonts.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* Estilos globais */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #f0f8ff; /* Cor de fundo levemente azulada */
+    color: #333;
+}
+
+/* Estilo do cabeçalho */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #007bff;
+    color: white;
+    padding: 2rem 0;
+    
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Estilo da seção principal */
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto; /* Centraliza o conteúdo principal */
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px; /* Cantos arredondados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Estilos de títulos e parágrafos */
+h2 {
+    color: #0056b3;
+    border-bottom: 2px solid #0056b3;
+    padding-bottom: 5px;
+}
+
+p {
+    text-align: justify;
+}
+
+/* Estilo da galeria de imagens */
+.galeria-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px; /* Espaço entre as imagens */
+    justify-content: center;
+}
+
+.galeria-container img {
+    width: 100%;
+    max-width: 250px; /* Largura máxima para as imagens na galeria */
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease; /* Efeito de transição ao passar o mouse */
+    cursor: pointer;
+}
+
+.galeria-container img:hover {
+    transform: scale(1.05); /* Aumenta a imagem ao passar o mouse */
+}
+
+/* Estilos para o lightbox com :target */
+.lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden; /* Começa invisível */
+    opacity: 0; /* Começa transparente */
+    transition: opacity 0.5s ease;
+    z-index: 1000;
+}
+
+.lightbox:target {
+    visibility: visible; /* Torna visível quando o ID é alvo no URL */
+    opacity: 1; /* Transforma em opaco */
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    object-fit: contain;
+}
+
+.lightbox a {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Estilo do container do vídeo */
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* Proporção 16:9 para vídeos responsivos */
+    height: 0;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Estilo da lista */
+ul {
+    list-style-type: square; /* Estilo do marcador da lista */
+    padding-left: 20px;
+}
+
+/* Estilo do link */
+.link-saiba-mais {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.link-saiba-mais:hover {
+    background-color: #218838;
+}
+
+/* Estilo do rodapé */
+footer {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
